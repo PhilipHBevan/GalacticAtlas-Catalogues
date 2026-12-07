@@ -19,24 +19,24 @@
       "sourceURL": "https://exoplanetarchive.ipac.caltech.edu/"
     },
     {
-      "dataVersion": 1,
+      "dataVersion": 2,
       "id": "gaia-solar-neighbourhood",
-      "minimumAppVersion": "1.0",
+      "minimumAppVersion": "1.1",
       "payload": {
-        "byteCount": 7303389,
+        "byteCount": 58582813,
         "compression": "none",
-        "downloadURL": "https://philiphbevan.github.io/GalacticAtlas-Catalogues/gaia-solar-neighbourhood-v1.json",
-        "fileName": "gaia-solar-neighbourhood-v1.json",
+        "downloadURL": "https://philiphbevan.github.io/GalacticAtlas-Catalogues/gaia-solar-neighbourhood-v2.json",
+        "fileName": "gaia-solar-neighbourhood-v2.json",
         "format": "json",
-        "sha256": "8a65b74082c4b560c0b95dea3057971ddc4a48b5a7611b29a462d10aa143eb6e"
+        "sha256": "4324ea015e0fd44c6bff314b75feecadad613b19af92b1766ab05f27eef0cbeb"
       },
-      "publishedAt": "2026-09-26T03:21:10Z",
-      "recordCount": 6842,
+      "publishedAt": "2026-12-06T15:57:43Z",
+      "recordCount": 227134,
       "schemaVersion": 1,
-      "sourceName": "ESA Gaia Archive (Gaia DR3)",
+      "sourceName": "Gaia DR4",
       "sourceURL": "https://gea.esac.esa.int/archive/"
     }
   ],
   "formatVersion": 1,
-  "publishedAt": "2026-11-20T15:09:35Z"
+  "publishedAt": "2026-12-06T15:57:43Z"
 }

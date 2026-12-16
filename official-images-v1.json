@@ -1,0 +1,606 @@
+[
+  {
+    "objectID": "barnards-e",
+    "images": [
+      {
+        "title": "Capella Observatory · Barnard’s E",
+        "url": "https://www.capella-observatory.com/ImageHTMLs/DiffuseNebula/B142-143.htm"
+      }
+    ]
+  },
+  {
+    "objectID": "blinking-planetary-nebula",
+    "images": [
+      {
+        "title": "NASA Science · Hubble view",
+        "url": "https://science.nasa.gov/asset/hubble/eye-shaped-planetary-nebula-ngc-6826/"
+      }
+    ]
+  },
+  {
+    "objectID": "blue-snowball-nebula",
+    "images": [
+      {
+        "title": "NASA Science · Hubble view",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-22/"
+      }
+    ]
+  },
+  {
+    "objectID": "boomerang-nebula",
+    "images": [
+      {
+        "title": "ALMA · Boomerang Nebula",
+        "url": "https://www.almaobservatory.org/en/170605b/"
+      }
+    ]
+  },
+  {
+    "objectID": "bubble-nebula",
+    "images": [
+      {
+        "title": "ESA/Hubble · Bubble Nebula",
+        "url": "https://esahubble.org/images/heic1608a/"
+      }
+    ]
+  },
+  {
+    "objectID": "butterfly-nebula",
+    "images": [
+      {
+        "title": "ESA · Hubble optical image",
+        "url": "https://esawebb.org/images/weic2517d/"
+      }
+    ]
+  },
+  {
+    "objectID": "california-nebula",
+    "images": [
+      {
+        "title": "Spitzer · Infrared mosaic",
+        "url": "https://www.spitzer.caltech.edu/image/ssc2020-10a-spitzer-california-nebula-mosaic"
+      }
+    ]
+  },
+  {
+    "objectID": "carina-nebula",
+    "images": [
+      {
+        "title": "Webb · Cosmic Cliffs",
+        "url": "https://esawebb.org/images/weic2205a/"
+      },
+      {
+        "title": "NASA Roman · Carina mosaic",
+        "url": "https://science.nasa.gov/asset/roman/carina-nebula-complex/",
+        "caption": "Observed 23 October 2026 · Visible and near-infrared\nWFI filters · F062, F087, F106, F129, F158, F184, F213\nImage credit · NASA, STScI, Caltech/IPAC"
+      }
+    ]
+  },
+  {
+    "objectID": "cassiopeia-a",
+    "images": [
+      {
+        "title": "Webb · Cassiopeia A dust",
+        "url": "https://esawebb.org/images/weic2624a/"
+      },
+      {
+        "title": "Chandra · X-ray and infrared",
+        "url": "https://chandra.harvard.edu/photo/2024/casa/"
+      }
+    ]
+  },
+  {
+    "objectID": "cats-eye-nebula",
+    "images": [
+      {
+        "title": "ESA/Hubble · Cat’s Eye Nebula",
+        "url": "https://esahubble.org/images/potm2602b/"
+      }
+    ]
+  },
+  {
+    "objectID": "cats-paw-nebula",
+    "images": [
+      {
+        "title": "Webb · Cat’s Paw close-up",
+        "url": "https://science.nasa.gov/asset/webb/cats-paw-nebula-nircam-image/"
+      }
+    ]
+  },
+  {
+    "objectID": "cave-nebula",
+    "images": [
+      {
+        "title": "NASA Science · Hubble view",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-9/"
+      }
+    ]
+  },
+  {
+    "objectID": "coalsack-nebula",
+    "images": [
+      {
+        "title": "ESO · Coalsack close-up",
+        "url": "https://www.eso.org/public/images/eso1539a/"
+      }
+    ]
+  },
+  {
+    "objectID": "cone-nebula",
+    "images": [
+      {
+        "title": "ESO · Very Large Telescope",
+        "url": "https://www.eso.org/public/images/eso2215a/"
+      }
+    ]
+  },
+  {
+    "objectID": "cotton-candy-nebula",
+    "images": [
+      {
+        "title": "NASA Science · Hubble view",
+        "url": "https://science.nasa.gov/asset/hubble/cotton-candy-nebula-iras17150-3224/"
+      }
+    ]
+  },
+  {
+    "objectID": "crab-nebula",
+    "images": [
+      {
+        "title": "Webb · Infrared",
+        "url": "https://science.nasa.gov/asset/webb/crab-nebula-nircam-and-miri-compass-image/"
+      },
+      {
+        "title": "Chandra · X-ray and composite",
+        "url": "https://chandra.harvard.edu/photo/2009/crab/index.html"
+      }
+    ]
+  },
+  {
+    "objectID": "dark-doodad-nebula",
+    "images": [
+      {
+        "title": "NASA APOD · Wide field",
+        "url": "https://science.nasa.gov/image-article/apod-2024-june-25-the-dark-doodad-nebula/"
+      }
+    ]
+  },
+  {
+    "objectID": "de-mairans-nebula",
+    "images": [
+      {
+        "title": "ESA/Hubble · Messier 43",
+        "url": "https://esahubble.org/images/potw1109a/"
+      }
+    ]
+  },
+  {
+    "objectID": "dumbbell-nebula",
+    "images": [
+      {
+        "title": "NASA Science · Hubble close-up",
+        "url": "https://science.nasa.gov/asset/hubble/close-up-of-m27-the-dumbbell-nebula/"
+      }
+    ]
+  },
+  {
+    "objectID": "eagle-nebula",
+    "images": [
+      {
+        "title": "Webb · Pillars of Creation",
+        "url": "https://esawebb.org/images/weic2216b/"
+      }
+    ]
+  },
+  {
+    "objectID": "egg-nebula",
+    "images": [
+      {
+        "title": "NASA Science · Hubble infrared",
+        "url": "https://science.nasa.gov/asset/hubble/the-egg-nebula-crl-2688-in-infrared-light/"
+      }
+    ]
+  },
+  {
+    "objectID": "elephants-trunk-nebula",
+    "images": [
+      {
+        "title": "Spitzer · Infrared composite",
+        "url": "https://www.spitzer.caltech.edu/image/ssc2003-06b1-spitzer-mips-irac-composite-image-of-a-dark-globule-in-ic-1396"
+      }
+    ]
+  },
+  {
+    "objectID": "eskimo-nebula",
+    "images": [
+      {
+        "title": "NASA Science · Hubble view",
+        "url": "https://science.nasa.gov/asset/hubble/ngc-2392/"
+      }
+    ]
+  },
+  {
+    "objectID": "flame-nebula",
+    "images": [
+      {
+        "title": "ESO · Infrared",
+        "url": "https://www.eso.org/public/images/eso0949a/"
+      }
+    ]
+  },
+  {
+    "objectID": "frosty-leo-nebula",
+    "images": [
+      {
+        "title": "ESA/Hubble · Frosty Leo",
+        "url": "https://esahubble.org/images/potw1149a/"
+      }
+    ]
+  },
+  {
+    "objectID": "galactic-centre",
+    "images": [
+      {
+        "title": "NASA Roman · Milky Way core mosaic",
+        "url": "https://science.nasa.gov/asset/roman/galactic-center/",
+        "caption": "Observed 7–8, 12 and 19–20 October 2026 · Visible and near-infrared\nWFI filters · F062, F106, F158, F184, F213\nImage credit · NASA, STScI, Caltech/IPAC"
+      }
+    ]
+  },
+  {
+    "objectID": "ghost-nebula",
+    "images": [
+      {
+        "title": "NASA APOD · Sh2-136",
+        "url": "https://science.nasa.gov/image-article/apod-2023-october-30-reflections-of-the-ghost-nebula/"
+      }
+    ]
+  },
+  {
+    "objectID": "gomezs-hamburger",
+    "images": [
+      {
+        "title": "ESA/Hubble · Gomez’s Hamburger",
+        "url": "https://esahubble.org/images/opo0219a/"
+      }
+    ]
+  },
+  {
+    "objectID": "heart-nebula",
+    "images": [
+      {
+        "title": "NASA Science · Heart and Soul",
+        "url": "https://science.nasa.gov/photojournal/heart-and-soul/"
+      }
+    ]
+  },
+  {
+    "objectID": "helix-nebula",
+    "images": [
+      {
+        "title": "ESO · Visible and infrared",
+        "url": "https://www.eso.org/public/images/comparisons/eso1205a/"
+      }
+    ]
+  },
+  {
+    "objectID": "hinds-variable-nebula",
+    "images": [
+      {
+        "title": "NASA APOD · T Tauri and NGC 1555",
+        "url": "https://science.nasa.gov/image-article/apod-2022-february-10-t-tauri-and-hinds-variable-nebula/"
+      }
+    ]
+  },
+  {
+    "objectID": "horsehead-nebula",
+    "images": [
+      {
+        "title": "Webb · Horsehead close-up",
+        "url": "https://esawebb.org/images/weic2411a/"
+      }
+    ]
+  },
+  {
+    "objectID": "hubbles-variable-nebula",
+    "images": [
+      {
+        "title": "ESA/Hubble · NGC 2261",
+        "url": "https://esahubble.org/images/opo9935c/"
+      }
+    ]
+  },
+  {
+    "objectID": "iris-nebula",
+    "images": [
+      {
+        "title": "NASA Science · Hubble view",
+        "url": "https://science.nasa.gov/image-detail/c4/"
+      }
+    ]
+  },
+  {
+    "objectID": "jellyfish-nebula",
+    "images": [
+      {
+        "title": "Chandra · X-ray and composite",
+        "url": "https://chandra.harvard.edu/photo/2015/ic443/"
+      }
+    ]
+  },
+  {
+    "objectID": "lagoon-nebula",
+    "images": [
+      {
+        "title": "ESA/Hubble · Lagoon Nebula",
+        "url": "https://esahubble.org/images/heic1808a/"
+      }
+    ]
+  },
+  {
+    "objectID": "little-dumbbell-nebula",
+    "images": [
+      {
+        "title": "ESA/Hubble · Messier 76",
+        "url": "https://esahubble.org/images/heic2408a/"
+      }
+    ]
+  },
+  {
+    "objectID": "little-ghost-nebula",
+    "images": [
+      {
+        "title": "NASA Science · Hubble view",
+        "url": "https://science.nasa.gov/asset/hubble/wfpc2-v-and-i-image-of-ngc-6369/"
+      }
+    ]
+  },
+  {
+    "objectID": "lobster-nebula",
+    "images": [
+      {
+        "title": "NOIRLab · Dark Energy Camera",
+        "url": "https://www.aura-astronomy.org/blog/2022/09/12/dark-energy-camera-captures-bright-young-stars-blazing-inside-glowing-nebula/"
+      }
+    ]
+  },
+  {
+    "objectID": "medusa-nebula",
+    "images": [
+      {
+        "title": "ESO · Very Large Telescope",
+        "url": "https://www.eso.org/public/images/eso1520a/"
+      }
+    ]
+  },
+  {
+    "objectID": "north-america-nebula",
+    "images": [
+      {
+        "title": "NASA Science · Visible and infrared",
+        "url": "https://science.nasa.gov/photojournal/north-america-nebula-in-different-lights/"
+      }
+    ]
+  },
+  {
+    "objectID": "omega-nebula",
+    "images": [
+      {
+        "title": "ESO · Infrared",
+        "url": "https://www.eso.org/public/images/eso2413b/"
+      }
+    ]
+  },
+  {
+    "objectID": "orion-nebula",
+    "images": [
+      {
+        "title": "ESA/Hubble · Orion mosaic",
+        "url": "https://esahubble.org/images/heic0601a/"
+      },
+      {
+        "title": "NASA Roman · Orion mosaic",
+        "url": "https://science.nasa.gov/asset/roman/orion-nebula/",
+        "caption": "Observed 8 October 2026 · Visible and near-infrared\nWFI filters · F062, F106, F146, F213\nImage credit · NASA, STScI, Caltech/IPAC"
+      }
+    ]
+  },
+  {
+    "objectID": "owl-nebula",
+    "images": [
+      {
+        "title": "Calar Alto · Messier 97",
+        "url": "https://elseptimocielo.fundaciondescubre.es/astronomia-visual/galeria-astrofotografica-de-calar-alto-english/the-owl-nebula/"
+      }
+    ]
+  },
+  {
+    "objectID": "pacman-nebula",
+    "images": [
+      {
+        "title": "NASA JPL · WISE infrared",
+        "url": "https://www.jpl.nasa.gov/images/pia14731-the-pacman-nebula/"
+      }
+    ]
+  },
+  {
+    "objectID": "pelican-nebula",
+    "images": [
+      {
+        "title": "Spitzer · Pelican and North America",
+        "url": "https://www.spitzer.caltech.edu/image/ssc2011-03a3-north-america-nebula-in-different-lights"
+      }
+    ]
+  },
+  {
+    "objectID": "pipe-nebula",
+    "images": [
+      {
+        "title": "ESO · Wide field",
+        "url": "https://www.eso.org/public/images/yb/"
+      }
+    ]
+  },
+  {
+    "objectID": "red-rectangle-nebula",
+    "images": [
+      {
+        "title": "ESA/Hubble · Red Rectangle",
+        "url": "https://esahubble.org/images/potw1007a/"
+      }
+    ]
+  },
+  {
+    "objectID": "red-spider-nebula",
+    "images": [
+      {
+        "title": "ESA/Webb · Hubble and Webb",
+        "url": "https://esawebb.org/images/comparisons/potm2510/"
+      }
+    ]
+  },
+  {
+    "objectID": "ring-nebula",
+    "images": [
+      {
+        "title": "Webb · Near-infrared",
+        "url": "https://esawebb.org/images/weic2320b/"
+      }
+    ]
+  },
+  {
+    "objectID": "rosette-nebula",
+    "images": [
+      {
+        "title": "NASA Science · Wide field",
+        "url": "https://science.nasa.gov/asset/hubble/rosette-nebula-context-image/"
+      }
+    ]
+  },
+  {
+    "objectID": "running-chicken-nebula",
+    "images": [
+      {
+        "title": "ESO · VLT Survey Telescope",
+        "url": "https://www.eso.org/public/images/eso2320a/"
+      }
+    ]
+  },
+  {
+    "objectID": "saturn-nebula",
+    "images": [
+      {
+        "title": "ESO · VLT/MUSE",
+        "url": "https://www.eso.org/public/images/eso1731a/"
+      }
+    ]
+  },
+  {
+    "objectID": "skull-nebula",
+    "images": [
+      {
+        "title": "ESO · Very Large Telescope",
+        "url": "https://www.eso.org/public/images/eso2019a/"
+      }
+    ]
+  },
+  {
+    "objectID": "snake-nebula",
+    "images": [
+      {
+        "title": "NASA APOD · Barnard 72",
+        "url": "https://science.nasa.gov/image-article/apod-2009-february-20-snake-in-the-dark/"
+      }
+    ]
+  },
+  {
+    "objectID": "soul-nebula",
+    "images": [
+      {
+        "title": "NASA Science · WISE infrared",
+        "url": "https://science.nasa.gov/photojournal/soul-nebula/"
+      }
+    ]
+  },
+  {
+    "objectID": "southern-ring-nebula",
+    "images": [
+      {
+        "title": "Webb · NGC 3132 in infrared",
+        "url": "https://science.nasa.gov/asset/webb/southern-ring-nebula-nircam-image/"
+      }
+    ]
+  },
+  {
+    "objectID": "spaghetti-nebula",
+    "images": [
+      {
+        "title": "IAC · Remote astrograph",
+        "url": "https://www.iac.es/en/outreach/news/spaghetti-nebula-new-image-iacs-remote-astrograph-0"
+      }
+    ]
+  },
+  {
+    "objectID": "statue-of-liberty-nebula",
+    "images": [
+      {
+        "title": "ESO · NGC 3576",
+        "url": "https://www.eso.org/public/images/eso0817b/"
+      }
+    ]
+  },
+  {
+    "objectID": "thors-helmet-nebula",
+    "images": [
+      {
+        "title": "ESO · Thor’s Helmet",
+        "url": "https://www.eso.org/public/images/eso1238a/"
+      }
+    ]
+  },
+  {
+    "objectID": "trifid-nebula",
+    "images": [
+      {
+        "title": "ESO · Visible light",
+        "url": "https://www.eso.org/public/images/eso1504g/"
+      }
+    ]
+  },
+  {
+    "objectID": "veil-nebula",
+    "images": [
+      {
+        "title": "ESA/Hubble · Veil close-up",
+        "url": "https://esahubble.org/images/potw2113a/"
+      }
+    ]
+  },
+  {
+    "objectID": "vela-supernova-remnant",
+    "images": [
+      {
+        "title": "ESO · Vela wide field",
+        "url": "https://www.eso.org/public/images/eso2214a/"
+      }
+    ]
+  },
+  {
+    "objectID": "witch-head-nebula",
+    "images": [
+      {
+        "title": "NASA Science · WISE infrared",
+        "url": "https://science.nasa.gov/photojournal/witch-head-brews-baby-stars/"
+      }
+    ]
+  },
+  {
+    "objectID": "wizard-nebula",
+    "images": [
+      {
+        "title": "NASA Science · WISE infrared",
+        "url": "https://science.nasa.gov/photojournal/ngc-7380/"
+      }
+    ]
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "catalogues": [
+    {
+      "dataVersion": 1,
+      "id": "official-images",
+      "minimumAppVersion": "1.1",
+      "payload": {
+        "byteCount": 14418,
+        "compression": "none",
+        "downloadURL": "https://philiphbevan.github.io/GalacticAtlas-Catalogues/official-images-v1.json",
+        "fileName": "official-images-v1.json",
+        "format": "json",
+        "sha256": "4cd4190227ae6cdd2b6b08a17eb60e51bd6e4ceb380959f4c28521810b32aa57"
+      },
+      "publishedAt": "2026-12-16T15:45:27Z",
+      "recordCount": 65,
+      "schemaVersion": 1,
+      "sourceName": "Galactic Atlas",
+      "sourceURL": "https://philiphbevan.github.io/GalacticAtlas-Catalogues/"
+    }
+  ],
+  "formatVersion": 1,
+  "publishedAt": "2026-12-16T15:45:27Z"
+}
